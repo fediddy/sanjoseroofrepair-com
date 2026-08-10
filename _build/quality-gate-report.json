@@ -1,0 +1,128 @@
+[
+  {
+    "file": "faq/index.html",
+    "severity": "WARN",
+    "check": "anti-slop-banned-phrases",
+    "message": "faq/index.html: 1 banned AI-tell phrase(s) found: ['peace of mind']",
+    "fix": "Fix: rewrite these. These are the highest-signal AI tells and should never appear."
+  },
+  {
+    "file": "gallery/index.html",
+    "severity": "WARN",
+    "check": "hero-no-cta",
+    "message": "No CTA (phone link or button) in hero",
+    "fix": ""
+  },
+  {
+    "file": "locations/alviso/index.html",
+    "severity": "WARN",
+    "check": "body-no-paragraphs",
+    "message": "Body has 187 words but only 1 <p> tags \u2014 wall of text",
+    "fix": "Fix: LOC_SERVICE_BODY should wrap text in <p> tags"
+  },
+  {
+    "file": "locations/cupertino/index.html",
+    "severity": "WARN",
+    "check": "body-no-paragraphs",
+    "message": "Body has 123 words but only 1 <p> tags \u2014 wall of text",
+    "fix": "Fix: LOC_SERVICE_BODY should wrap text in <p> tags"
+  },
+  {
+    "file": "locations/fremont/index.html",
+    "severity": "WARN",
+    "check": "body-no-paragraphs",
+    "message": "Body has 112 words but only 1 <p> tags \u2014 wall of text",
+    "fix": "Fix: LOC_SERVICE_BODY should wrap text in <p> tags"
+  },
+  {
+    "file": "locations/index.html",
+    "severity": "WARN",
+    "check": "hero-no-cta",
+    "message": "No CTA (phone link or button) in hero",
+    "fix": ""
+  },
+  {
+    "file": "locations/los-gatos/index.html",
+    "severity": "WARN",
+    "check": "body-no-paragraphs",
+    "message": "Body has 108 words but only 1 <p> tags \u2014 wall of text",
+    "fix": "Fix: LOC_SERVICE_BODY should wrap text in <p> tags"
+  },
+  {
+    "file": "locations/milpitas/index.html",
+    "severity": "WARN",
+    "check": "body-no-paragraphs",
+    "message": "Body has 143 words but only 1 <p> tags \u2014 wall of text",
+    "fix": "Fix: LOC_SERVICE_BODY should wrap text in <p> tags"
+  },
+  {
+    "file": "locations/mountain-view/index.html",
+    "severity": "WARN",
+    "check": "body-no-paragraphs",
+    "message": "Body has 168 words but only 1 <p> tags \u2014 wall of text",
+    "fix": "Fix: LOC_SERVICE_BODY should wrap text in <p> tags"
+  },
+  {
+    "file": "locations/santa-clara/index.html",
+    "severity": "WARN",
+    "check": "body-no-paragraphs",
+    "message": "Body has 156 words but only 1 <p> tags \u2014 wall of text",
+    "fix": "Fix: LOC_SERVICE_BODY should wrap text in <p> tags"
+  },
+  {
+    "file": "locations/saratoga/index.html",
+    "severity": "WARN",
+    "check": "body-no-paragraphs",
+    "message": "Body has 129 words but only 1 <p> tags \u2014 wall of text",
+    "fix": "Fix: LOC_SERVICE_BODY should wrap text in <p> tags"
+  },
+  {
+    "file": "services/gutter-installation/index.html",
+    "severity": "WARN",
+    "check": "anti-slop-banned-words",
+    "message": "services/gutter-installation/index.html: 1 banned AI-tell word(s) found: ['seamless']",
+    "fix": "Fix: rewrite these. The AI-slop ruleset in the LLM prompt should prevent this; if it keeps happening, the LLM is ignoring the prompt rules."
+  },
+  {
+    "file": "services/index.html",
+    "severity": "WARN",
+    "check": "hero-no-cta",
+    "message": "No CTA (phone link or button) in hero",
+    "fix": ""
+  },
+  {
+    "file": "services/index.html",
+    "severity": "BLOCK",
+    "check": "image-starved",
+    "message": "services/index.html has only 2 images (min 3) \u2014 page is photo-starved",
+    "fix": "Fix: template is not placing fetched images. Wire SERVICES_GRID_HTML icons / GALLERY_GRID_HTML / hero IMAGE.* into the template."
+  },
+  {
+    "file": "services/roof-coating/index.html",
+    "severity": "WARN",
+    "check": "anti-slop-banned-words",
+    "message": "services/roof-coating/index.html: 1 banned AI-tell word(s) found: ['seamless']",
+    "fix": "Fix: rewrite these. The AI-slop ruleset in the LLM prompt should prevent this; if it keeps happening, the LLM is ignoring the prompt rules."
+  },
+  {
+    "file": "services/roof-coating/index.html",
+    "severity": "WARN",
+    "check": "anti-slop-banned-phrases",
+    "message": "services/roof-coating/index.html: 1 banned AI-tell phrase(s) found: ['peace of mind']",
+    "fix": "Fix: rewrite these. These are the highest-signal AI tells and should never appear."
+  },
+  {
+    "file": "(cross-page)",
+    "severity": "WARN",
+    "check": "service-page-similarity",
+    "message": "Highest service-page similarity 4% (services/gutter-installation/index.html \u2194 services/skylight-installation/index.html) \u2014 under block threshold, informational.",
+    "fix": ""
+  },
+  {
+    "file": "(cross-page)",
+    "severity": "WARN",
+    "check": "location-page-similarity",
+    "message": "Highest location-page similarity 13% (locations/newark/index.html \u2194 locations/sunnyvale/index.html) \u2014 under block threshold, informational.",
+    "fix": ""
+  }
+]
